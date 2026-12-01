@@ -1,6 +1,6 @@
 # LOW WEI KEE
 
-I build practical software and AI-assisted workflows, with a focus on clear documentation, verifiable results, and responsible use of data.
+Software Engineering student at Sichuan University building practical software, AI-assisted workflows, and research tools.
 
 <p>
   <a href="https://github.com/Wei-Kee"><img src="https://img.shields.io/badge/GitHub-Wei--Kee-181717?style=for-the-badge&logo=github" alt="GitHub: Wei-Kee"></a>
@@ -8,9 +8,14 @@ I build practical software and AI-assisted workflows, with a focus on clear docu
 
 ## 👋 About Me
 
-I work on AI-assisted software and research workflows, web applications, evidence-based research automation, and Malaysian business research and digital services.
+I am a Software Engineering student at Sichuan University with an interest in building useful, well-documented software. My work spans web application development, AI-assisted tools, and evidence-based research workflows.
 
-I aim to keep project scope honest, make assumptions visible, and verify claims against available evidence. Demo features are labelled clearly, and private data and credentials stay out of public repositories.
+I value clear requirements, reliable implementation, and honest communication about what a project can and cannot do. I aim to verify results, document important decisions, and handle data responsibly. Demonstration features are identified clearly, and private data and credentials are kept out of public repositories.
+
+## 🎓 Education
+
+- **Sichuan University**
+- **Major:** Software Engineering
 
 ## 🌐 Socials
 
@@ -43,20 +48,11 @@ I aim to keep project scope honest, make assumptions visible, and verify claims 
 | [Malaysia B2B Lead Generation](./skills/malaysia-b2b-lead-generation) | Research and qualify Malaysian business prospects with verified public contact details. |
 | [GigNest](./docs/gignest.md) | Gig marketplace concept focused on matching people with local and remote work. |
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Wei-Kee&show_icons=true&hide_border=true&rank_icon=github" alt="Wei-Kee's GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wei-Kee&layout=compact&hide_border=true" alt="Most used languages">
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=Wei-Kee&hide_border=true" alt="Wei-Kee's contribution streak">
-</p>
+View my repositories, contribution history, and public activity on [my GitHub profile](https://github.com/Wei-Kee?tab=repositories).
 
 ## 📁 Repository Guide
 
 - `skills/` — reusable agent workflows.
 - `docs/` — project notes and setup guides.
-
-Find more on [my GitHub profile](https://github.com/Wei-Kee?tab=repositories).
