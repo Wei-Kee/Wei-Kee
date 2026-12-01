@@ -1,30 +1,30 @@
 # LOW WEI KEE
 
-Exploring practical software projects, AI-assisted workflows, and B2B referral partnerships in Malaysia.
+I build practical software and AI-assisted workflows, with a focus on clear documentation, verifiable results, and responsible use of data.
 
-## Current focus
+## Focus areas
 
-- Building a structured workflow for researching Malaysian businesses and potential partners.
-- Creating reusable Codex skills with source-backed research and human-reviewed outreach.
-- Developing and documenting practical web application projects.
+- AI-assisted software and research workflows
+- Web application development
+- Evidence-based research automation
+- Malaysian business research and digital services
 
-## Projects
+## Featured projects
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Malaysia B2B Lead Generation](skills/malaysia-b2b-lead-generation) | Company research, contact verification, prospect qualification and partnership follow-up | Personal Codex skill; every email requires approval |
-| [GigNest](docs/gignest.md) | Local and remote gig marketplace concept with skill matching | Prototype; payments are simulated |
-| [WS AI](https://github.com/Wei-Kee/WS-AI) | AI learning companion for university students, combining note organization, study planning, schedule conflict detection and focus sessions | Hackathon demo |
+| Project | What it does |
+| --- | --- |
+| [WS AI](https://github.com/Wei-Kee/WS-AI) | Demonstration learning companion and academic planner for university students. |
+| [AutoResearch Skills](./skills/autoresearch/README.md) | Five reusable workflows for literature review, method exploration, experiments, manuscripts, and end-to-end research. Adapted from [ShopnilSen/ed-queue-optimization](https://github.com/ShopnilSen/ed-queue-optimization); upstream authorship and license are preserved. |
+| [Malaysia B2B Lead Generation](./skills/malaysia-b2b-lead-generation) | Research and qualify Malaysian business prospects with verified public contact details. |
+| [GigNest](./docs/gignest.md) | Gig marketplace concept focused on matching people with local and remote work. |
 
 ## How I work
 
-I value clear documentation, verifiable information and honest project scope. My B2B workflow separates published contact details from confirmed delivery and replies, and keeps client records out of public repositories.
+I aim to keep project scope honest, make assumptions visible, and verify claims against available evidence. Demo features are labelled clearly, and private data and credentials stay out of public repositories.
 
 ## Repository guide
 
-- [`skills/`](skills/) — reusable agent workflows and installation instructions.
-- [`docs/gignest.md`](docs/gignest.md) — preserved GigNest setup guide, architecture and roadmap.
+- `skills/` — reusable agent workflows.
+- `docs/` — project notes and setup guides.
 
-## Collaboration
-
-Currently exploring referral partnerships for Malaysian businesses seeking websites, custom systems and digital services. You can find my public projects on [GitHub](https://github.com/Wei-Kee?tab=repositories).
+Find more on [my GitHub profile](https://github.com/Wei-Kee?tab=repositories).
